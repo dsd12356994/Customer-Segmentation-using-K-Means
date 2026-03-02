@@ -1,0 +1,1239 @@
+Customer id,Gender,Age,Payment method
+C00001,F,38,Credit Card
+C00002,F,43,Credit Card
+C00003,F,31,Credit Card
+C00004,M,34,Credit Card
+C00005,F,43,Cash
+C00006,F,41,Credit Card
+C00007,F,45,Credit Card
+C00008,M,48,Credit Card
+C00009,F,40,Credit Card
+C00010,F,25,Credit Card
+C00011,F,29,Credit Card
+C00012,F,51,Credit Card
+C00013,F,39,Credit Card
+C00014,M,27,Cash
+C00015,F,47,Mobile Payment
+C00016,M,38,Cash
+C00017,F,44,Credit Card
+C00018,M,37,Credit Card
+C00019,F,44,Cash
+C00020,M,37,Mobile Payment
+C00021,M,27,Cash
+C00022,M,53,Credit Card
+C00023,F,33,Credit Card
+C00024,M,38,Cash
+C00025,M,31,Credit Card
+C00026,M,51,Mobile Payment
+C00027,F,47,Mobile Payment
+C00028,F,29,Cash
+C00029,F,32,Mobile Payment
+C00030,M,52,Credit Card
+C00031,F,33,Credit Card
+C00032,M,44,Cash
+C00033,M,28,Cash
+C00034,F,36,Credit Card
+C00035,M,28,Credit Card
+C00036,F,31,Credit Card
+C00037,F,33,Mobile Payment
+C00038,F,36,Credit Card
+C00039,F,29,Mobile Payment
+C00040,F,33,Credit Card
+C00041,F,32,Credit Card
+C00042,M,36,Cash
+C00043,F,26,Credit Card
+C00044,M,36,Cash
+C00045,M,31,Mobile Payment
+C00046,M,23,Cash
+C00047,F,28,Mobile Payment
+C00048,M,53,Cash
+C00049,F,29,Credit Card
+C00050,M,39,Credit Card
+C00051,M,53,Cash
+C00052,M,30,Cash
+C00053,M,48,Credit Card
+C00054,M,51,Credit Card
+C00055,F,42,Credit Card
+C00056,F,30,Credit Card
+C00057,F,35,Cash
+C00058,M,32,Cash
+C00059,M,41,Credit Card
+C00060,M,24,Cash
+C00061,F,39,Credit Card
+C00062,F,39,Mobile Payment
+C00063,F,29,Cash
+C00064,M,47,Credit Card
+C00065,M,35,Credit Card
+C00066,F,35,Credit Card
+C00067,F,33,Credit Card
+C00068,M,32,Credit Card
+C00069,F,29,Cash
+C00070,M,27,Credit Card
+C00071,M,25,Credit Card
+C00072,M,37,Mobile Payment
+C00073,M,44,Cash
+C00074,F,34,Cash
+C00075,F,23,Credit Card
+C00076,M,40,Credit Card
+C00077,F,34,Credit Card
+C00078,F,27,Credit Card
+C00079,M,49,Mobile Payment
+C00080,F,45,Cash
+C00081,M,30,Cash
+C00082,M,32,Cash
+C00083,M,47,Cash
+C00084,F,45,Cash
+C00085,M,40,Cash
+C00086,F,23,Credit Card
+C00087,M,25,Cash
+C00088,M,53,Cash
+C00089,F,47,Credit Card
+C00090,F,24,Credit Card
+C00091,M,30,Cash
+C00092,F,36,Cash
+C00093,M,44,Credit Card
+C00094,M,32,Credit Card
+C00095,M,34,Credit Card
+C00096,M,43,Cash
+C00097,F,53,Cash
+C00098,M,37,Credit Card
+C00099,M,26,Credit Card
+C00100,M,51,Credit Card
+C00101,M,47,Credit Card
+C00102,M,26,Cash
+C00103,M,25,Credit Card
+C00104,M,32,Cash
+C00105,M,44,Cash
+C00106,M,38,Mobile Payment
+C00107,M,31,Mobile Payment
+C00108,M,40,Mobile Payment
+C00109,M,32,Credit Card
+C00110,M,36,Cash
+C00111,M,29,Cash
+C00112,M,35,Cash
+C00113,M,27,Credit Card
+C00114,M,46,Mobile Payment
+C00115,F,29,Cash
+C00116,F,32,Cash
+C00117,M,28,Credit Card
+C00118,F,41,Credit Card
+C00119,M,50,Mobile Payment
+C00120,M,30,Mobile Payment
+C00121,M,28,Credit Card
+C00122,M,52,Mobile Payment
+C00123,F,27,Credit Card
+C00124,F,31,Credit Card
+C00125,F,49,Mobile Payment
+C00126,M,40,Credit Card
+C00127,M,39,Credit Card
+C00128,F,49,Cash
+C00129,M,39,Credit Card
+C00130,M,24,Credit Card
+C00131,F,39,Credit Card
+C00132,F,48,Cash
+C00133,M,23,Mobile Payment
+C00134,F,49,Credit Card
+C00135,F,40,Credit Card
+C00136,M,35,Credit Card
+C00137,F,23,Mobile Payment
+C00138,M,26,Cash
+C00139,F,39,Cash
+C00140,F,31,Cash
+C00141,F,24,Credit Card
+C00142,M,43,Credit Card
+C00143,M,51,Mobile Payment
+C00144,M,41,Credit Card
+C00145,M,34,Mobile Payment
+C00146,M,42,Credit Card
+C00147,F,40,Cash
+C00148,M,32,Credit Card
+C00149,M,26,Credit Card
+C00150,M,26,Credit Card
+C00151,M,45,Cash
+C00152,F,27,Credit Card
+C00153,M,45,Cash
+C00154,F,52,Mobile Payment
+C00155,M,39,Cash
+C00156,M,50,Credit Card
+C00157,F,45,Credit Card
+C00158,M,43,Cash
+C00159,M,27,Cash
+C00160,F,25,Credit Card
+C00161,F,45,Credit Card
+C00162,M,42,Credit Card
+C00163,M,48,Mobile Payment
+C00164,F,40,Credit Card
+C00165,M,29,Cash
+C00166,F,47,Credit Card
+C00167,M,36,Credit Card
+C00168,F,24,Cash
+C00169,F,43,Credit Card
+C00170,F,39,Credit Card
+C00171,F,44,Cash
+C00172,F,23,Cash
+C00173,M,49,Mobile Payment
+C00174,M,26,Credit Card
+C00175,F,38,Credit Card
+C00176,F,33,Credit Card
+C00177,F,41,Cash
+C00178,F,28,Credit Card
+C00179,F,42,Mobile Payment
+C00180,M,51,Credit Card
+C00181,F,45,Cash
+C00182,M,38,Credit Card
+C00183,M,31,Mobile Payment
+C00184,M,43,Cash
+C00185,M,36,Credit Card
+C00186,M,35,Credit Card
+C00187,F,33,Credit Card
+C00188,F,38,Cash
+C00189,M,34,Credit Card
+C00190,M,32,Cash
+C00191,F,39,Credit Card
+C00192,F,24,Cash
+C00193,M,36,Credit Card
+C00194,F,37,Mobile Payment
+C00195,F,26,Cash
+C00196,M,48,Credit Card
+C00197,F,40,Cash
+C00198,F,27,Credit Card
+C00199,F,28,Credit Card
+C00200,M,39,Cash
+C00201,F,26,Cash
+C00202,F,25,Credit Card
+C00203,M,25,Mobile Payment
+C00204,F,34,Mobile Payment
+C00205,M,36,Mobile Payment
+C00206,F,52,Credit Card
+C00207,F,39,Credit Card
+C00208,M,35,Cash
+C00209,F,53,Credit Card
+C00210,M,44,Cash
+C00211,M,39,Cash
+C00212,M,51,Credit Card
+C00213,F,26,Cash
+C00214,F,41,Cash
+C00215,M,49,Credit Card
+C00216,F,41,Cash
+C00217,M,34,Credit Card
+C00218,M,24,Cash
+C00219,F,40,Cash
+C00220,M,29,Credit Card
+C00221,F,49,Credit Card
+C00222,F,30,Mobile Payment
+C00223,F,29,Mobile Payment
+C00224,M,41,Cash
+C00225,F,52,Cash
+C00226,M,23,Credit Card
+C00227,F,27,Mobile Payment
+C00228,F,44,Cash
+C00229,F,32,Credit Card
+C00230,F,26,Credit Card
+C00231,M,46,Cash
+C00232,F,28,Credit Card
+C00233,F,34,Mobile Payment
+C00234,F,28,Cash
+C00235,M,51,Credit Card
+C00236,F,44,Credit Card
+C00237,M,43,Credit Card
+C00238,F,38,Cash
+C00239,F,26,Credit Card
+C00240,F,40,Credit Card
+C00241,F,47,Credit Card
+C00242,M,26,Credit Card
+C00243,F,23,Cash
+C00244,F,52,Credit Card
+C00245,F,40,Credit Card
+C00246,F,48,Credit Card
+C00247,M,29,Cash
+C00248,M,52,Credit Card
+C00249,F,28,Cash
+C00250,M,36,Cash
+C00251,F,42,Credit Card
+C00252,M,44,Cash
+C00253,F,45,Mobile Payment
+C00254,M,47,Credit Card
+C00255,M,48,Credit Card
+C00256,M,30,Credit Card
+C00257,F,49,Credit Card
+C00258,F,43,Credit Card
+C00259,F,36,Credit Card
+C00260,M,32,Credit Card
+C00261,F,33,Credit Card
+C00262,F,41,Cash
+C00263,M,33,Mobile Payment
+C00264,M,30,Cash
+C00265,F,25,Credit Card
+C00266,F,37,Cash
+C00267,F,31,Credit Card
+C00268,F,29,Credit Card
+C00269,M,42,Credit Card
+C00270,F,47,Cash
+C00271,F,51,Credit Card
+C00272,F,31,Credit Card
+C00273,F,36,Cash
+C00274,F,39,Cash
+C00275,F,44,Credit Card
+C00276,M,53,Credit Card
+C00277,M,40,Cash
+C00278,F,43,Cash
+C00279,F,46,Credit Card
+C00280,F,53,Credit Card
+C00281,M,39,Credit Card
+C00282,F,25,Credit Card
+C00283,F,44,Credit Card
+C00284,M,52,Mobile Payment
+C00285,F,48,Credit Card
+C00286,F,53,Cash
+C00287,M,39,Credit Card
+C00288,F,32,Credit Card
+C00289,F,35,Credit Card
+C00290,F,40,Credit Card
+C00291,F,28,Credit Card
+C00292,F,37,Credit Card
+C00293,F,30,Credit Card
+C00294,M,37,Cash
+C00295,F,41,Cash
+C00296,F,25,Mobile Payment
+C00297,F,24,Mobile Payment
+C00298,F,43,Credit Card
+C00299,F,48,Cash
+C00300,M,32,Credit Card
+C00301,M,41,Credit Card
+C00302,M,28,Cash
+C00303,M,41,Credit Card
+C00304,M,45,Cash
+C00305,M,48,Credit Card
+C00306,F,50,Credit Card
+C00307,F,49,Cash
+C00308,F,45,Credit Card
+C00309,M,40,Cash
+C00310,F,27,Credit Card
+C00311,F,50,Cash
+C00312,F,37,Credit Card
+C00313,M,34,Credit Card
+C00314,F,32,Credit Card
+C00315,M,52,Mobile Payment
+C00316,F,33,Mobile Payment
+C00317,F,33,Mobile Payment
+C00318,F,37,Credit Card
+C00319,M,23,Credit Card
+C00320,F,48,Credit Card
+C00321,M,32,Credit Card
+C00322,M,42,Credit Card
+C00323,F,40,Credit Card
+C00324,F,53,Cash
+C00325,M,27,Cash
+C00326,M,23,Mobile Payment
+C00327,M,36,Cash
+C00328,M,23,Mobile Payment
+C00329,M,33,Credit Card
+C00330,M,27,Credit Card
+C00331,F,33,Credit Card
+C00332,M,26,Mobile Payment
+C00333,F,43,Mobile Payment
+C00334,F,23,Credit Card
+C00335,M,30,Cash
+C00336,F,52,Credit Card
+C00337,M,49,Credit Card
+C00338,M,34,Credit Card
+C00339,F,34,Cash
+C00340,F,50,Cash
+C00341,M,29,Credit Card
+C00342,M,43,Cash
+C00343,F,47,Cash
+C00344,F,35,Credit Card
+C00345,F,25,Credit Card
+C00346,M,26,Cash
+C00347,F,26,Mobile Payment
+C00348,M,46,Mobile Payment
+C00349,F,52,Cash
+C00350,M,28,Credit Card
+C00351,F,44,Credit Card
+C00352,F,23,Credit Card
+C00353,M,38,Cash
+C00354,F,42,Credit Card
+C00355,F,46,Credit Card
+C00356,F,37,Credit Card
+C00357,F,42,Cash
+C00358,F,34,Cash
+C00359,F,34,Cash
+C00360,F,48,Credit Card
+C00361,M,31,Cash
+C00362,F,27,Credit Card
+C00363,M,40,Credit Card
+C00364,F,23,Mobile Payment
+C00365,M,38,Credit Card
+C00366,F,53,Cash
+C00367,F,28,Credit Card
+C00368,M,50,Credit Card
+C00369,F,48,Credit Card
+C00370,F,37,Credit Card
+C00371,M,40,Mobile Payment
+C00372,M,46,Cash
+C00373,M,45,Credit Card
+C00374,M,37,Cash
+C00375,F,52,Cash
+C00376,M,43,Credit Card
+C00377,F,48,Cash
+C00378,M,50,Credit Card
+C00379,F,46,Mobile Payment
+C00380,M,48,Cash
+C00381,F,47,Mobile Payment
+C00382,F,23,Credit Card
+C00383,M,33,Cash
+C00384,F,24,Cash
+C00385,M,40,Credit Card
+C00386,M,39,Cash
+C00387,F,24,Credit Card
+C00388,M,50,Cash
+C00389,M,40,Cash
+C00390,F,40,Cash
+C00391,F,29,Credit Card
+C00392,M,52,Credit Card
+C00393,M,40,Cash
+C00394,M,46,Credit Card
+C00395,M,23,Cash
+C00396,F,45,Cash
+C00397,F,46,Credit Card
+C00398,M,27,Mobile Payment
+C00399,M,23,Mobile Payment
+C00400,M,50,Credit Card
+C00401,M,27,Credit Card
+C00402,M,33,Credit Card
+C00403,M,53,Credit Card
+C00404,F,38,Credit Card
+C00405,M,26,Cash
+C00406,M,29,Credit Card
+C00407,M,27,Credit Card
+C00408,M,25,Mobile Payment
+C00409,F,49,Credit Card
+C00410,M,24,Credit Card
+C00411,F,53,Credit Card
+C00412,M,35,Credit Card
+C00413,F,29,Mobile Payment
+C00414,F,43,Cash
+C00415,F,38,Credit Card
+C00416,M,50,Credit Card
+C00417,F,28,Cash
+C00418,F,42,Credit Card
+C00419,M,37,Credit Card
+C00420,F,35,Mobile Payment
+C00421,M,43,Cash
+C00422,F,45,Cash
+C00423,M,42,Mobile Payment
+C00424,M,33,Credit Card
+C00425,M,53,Credit Card
+C00426,M,29,Cash
+C00427,M,23,Credit Card
+C00428,F,36,Mobile Payment
+C00429,M,52,Credit Card
+C00430,M,51,Credit Card
+C00431,M,47,Cash
+C00432,M,31,Credit Card
+C00433,M,38,Credit Card
+C00434,M,35,Cash
+C00435,F,34,Credit Card
+C00436,F,39,Credit Card
+C00437,M,33,Credit Card
+C00438,M,46,Cash
+C00439,M,43,Credit Card
+C00440,F,23,Credit Card
+C00441,M,42,Cash
+C00442,F,41,Cash
+C00443,M,27,Cash
+C00444,M,27,Credit Card
+C00445,M,42,Credit Card
+C00446,M,43,Cash
+C00447,F,38,Cash
+C00448,F,51,Mobile Payment
+C00449,F,45,Cash
+C00450,F,45,Cash
+C00451,M,38,Credit Card
+C00452,M,42,Cash
+C00453,M,44,Cash
+C00454,M,38,Credit Card
+C00455,M,48,Credit Card
+C00456,M,31,Cash
+C00457,M,40,Credit Card
+C00458,M,34,Credit Card
+C00459,M,49,Cash
+C00460,M,53,Cash
+C00461,F,28,Credit Card
+C00462,F,49,Mobile Payment
+C00463,M,41,Credit Card
+C00464,F,33,Credit Card
+C00465,F,35,Cash
+C00466,F,37,Cash
+C00467,M,33,Mobile Payment
+C00468,F,29,Credit Card
+C00469,M,31,Cash
+C00470,M,35,Credit Card
+C00471,M,29,Credit Card
+C00472,F,38,Credit Card
+C00473,F,46,Credit Card
+C00474,F,33,Credit Card
+C00475,F,25,Credit Card
+C00476,M,36,Credit Card
+C00477,M,40,Credit Card
+C00478,M,24,Credit Card
+C00479,F,38,Credit Card
+C00480,F,26,Credit Card
+C00481,F,28,Credit Card
+C00482,F,39,Cash
+C00483,F,36,Credit Card
+C00484,F,48,Cash
+C00485,F,46,Mobile Payment
+C00486,M,52,Cash
+C00487,F,25,Credit Card
+C00488,F,50,Credit Card
+C00489,M,52,Cash
+C00490,M,26,Cash
+C00491,M,42,Credit Card
+C00492,F,36,Mobile Payment
+C00493,M,46,Credit Card
+C00494,F,52,Credit Card
+C00495,F,23,Cash
+C00496,M,38,Credit Card
+C00497,F,23,Mobile Payment
+C00498,M,50,Credit Card
+C00499,F,31,Mobile Payment
+C00500,M,48,Credit Card
+C00501,M,25,Credit Card
+C00502,F,41,Mobile Payment
+C00503,M,33,Cash
+C00504,M,24,Credit Card
+C00505,M,38,Mobile Payment
+C00506,M,28,Credit Card
+C00507,M,31,Credit Card
+C00508,F,26,Cash
+C00509,F,27,Credit Card
+C00510,F,43,Cash
+C00511,M,38,Credit Card
+C00512,F,38,Credit Card
+C00513,M,39,Cash
+C00514,M,24,Credit Card
+C00515,M,48,Cash
+C00516,F,23,Credit Card
+C00517,F,37,Credit Card
+C00518,F,31,Credit Card
+C00519,M,53,Credit Card
+C00520,M,39,Credit Card
+C00521,M,41,Cash
+C00522,F,49,Mobile Payment
+C00523,F,47,Credit Card
+C00524,M,35,Cash
+C00525,M,48,Credit Card
+C00526,F,41,Credit Card
+C00527,F,30,Credit Card
+C00528,F,31,Credit Card
+C00529,M,40,Cash
+C00530,M,48,Mobile Payment
+C00531,M,51,Cash
+C00532,F,34,Credit Card
+C00533,M,35,Mobile Payment
+C00534,F,46,Cash
+C00535,F,26,Credit Card
+C00536,M,35,Mobile Payment
+C00537,M,23,Credit Card
+C00538,M,47,Mobile Payment
+C00539,M,51,Cash
+C00540,F,45,Credit Card
+C00541,F,38,Credit Card
+C00542,F,31,Mobile Payment
+C00543,M,45,Credit Card
+C00544,M,27,Credit Card
+C00545,F,26,Credit Card
+C00546,M,32,Credit Card
+C00547,F,27,Mobile Payment
+C00548,F,49,Mobile Payment
+C00549,F,52,Credit Card
+C00550,M,23,Credit Card
+C00551,M,23,Credit Card
+C00552,M,33,Cash
+C00553,M,45,Credit Card
+C00554,M,25,Credit Card
+C00555,M,28,Cash
+C00556,F,34,Credit Card
+C00557,M,42,Credit Card
+C00558,M,45,Credit Card
+C00559,F,39,Credit Card
+C00560,F,37,Cash
+C00561,F,51,Cash
+C00562,M,50,Credit Card
+C00563,F,37,Cash
+C00564,F,24,Cash
+C00565,F,38,Cash
+C00566,F,48,Credit Card
+C00567,M,41,Credit Card
+C00568,F,42,Cash
+C00569,M,43,Credit Card
+C00570,F,45,Mobile Payment
+C00571,F,38,Credit Card
+C00572,F,25,Cash
+C00573,F,43,Cash
+C00574,M,23,Credit Card
+C00575,F,51,Credit Card
+C00576,F,28,Cash
+C00577,F,28,Credit Card
+C00578,F,32,Mobile Payment
+C00579,F,24,Credit Card
+C00580,F,42,Credit Card
+C00581,M,49,Credit Card
+C00582,F,34,Cash
+C00583,M,28,Credit Card
+C00584,F,36,Credit Card
+C00585,F,31,Mobile Payment
+C00586,M,42,Cash
+C00587,M,33,Credit Card
+C00588,F,28,Credit Card
+C00589,M,43,Credit Card
+C00590,M,43,Cash
+C00591,F,42,Credit Card
+C00592,M,34,Mobile Payment
+C00593,F,29,Credit Card
+C00594,M,52,Mobile Payment
+C00595,M,26,Mobile Payment
+C00596,F,37,Credit Card
+C00597,F,27,Credit Card
+C00598,M,36,Cash
+C00599,F,50,Credit Card
+C00600,M,23,Credit Card
+C00601,M,35,Cash
+C00602,M,51,Cash
+C00603,M,39,Credit Card
+C00604,M,28,Credit Card
+C00605,M,51,Cash
+C00606,F,34,Cash
+C00607,F,32,Credit Card
+C00608,M,30,Cash
+C00609,M,52,Credit Card
+C00610,M,32,Credit Card
+C00611,F,33,Mobile Payment
+C00612,M,30,Cash
+C00613,F,33,Credit Card
+C00614,M,35,Cash
+C00615,M,32,Credit Card
+C00616,F,30,Credit Card
+C00617,M,45,Cash
+C00618,F,37,Cash
+C00619,F,45,Cash
+C00620,F,38,Credit Card
+C00621,M,43,Cash
+C00622,F,51,Credit Card
+C00623,F,34,Cash
+C00624,F,25,Mobile Payment
+C00625,M,52,Cash
+C00626,M,44,Credit Card
+C00627,F,40,Cash
+C00628,M,28,Credit Card
+C00629,M,53,Cash
+C00630,M,41,Credit Card
+C00631,F,27,Cash
+C00632,F,52,Credit Card
+C00633,M,26,Credit Card
+C00634,M,41,Credit Card
+C00635,M,37,Mobile Payment
+C00636,M,27,Credit Card
+C00637,M,45,Mobile Payment
+C00638,F,36,Credit Card
+C00639,F,38,Credit Card
+C00640,F,23,Credit Card
+C00641,M,37,Mobile Payment
+C00642,F,27,Credit Card
+C00643,F,38,Credit Card
+C00644,M,25,Credit Card
+C00645,F,48,Credit Card
+C00646,F,48,Credit Card
+C00647,F,29,Mobile Payment
+C00648,F,50,Credit Card
+C00649,M,24,Credit Card
+C00650,F,29,Credit Card
+C00651,M,38,Credit Card
+C00652,F,30,Mobile Payment
+C00653,M,27,Credit Card
+C00654,M,40,Mobile Payment
+C00655,F,47,Cash
+C00656,F,44,Cash
+C00657,M,24,Cash
+C00658,M,25,Credit Card
+C00659,M,32,Credit Card
+C00660,M,45,Credit Card
+C00661,M,29,Cash
+C00662,F,47,Credit Card
+C00663,M,30,Cash
+C00664,M,36,Cash
+C00665,F,40,Credit Card
+C00666,M,38,Cash
+C00667,M,41,Cash
+C00668,M,33,Mobile Payment
+C00669,M,34,Cash
+C00670,M,47,Credit Card
+C00671,M,35,Credit Card
+C00672,F,51,Credit Card
+C00673,F,39,Cash
+C00674,F,46,Cash
+C00675,M,50,Credit Card
+C00676,F,39,Cash
+C00677,F,51,Credit Card
+C00678,F,44,Credit Card
+C00679,F,46,Credit Card
+C00680,M,43,Credit Card
+C00681,M,35,Credit Card
+C00682,M,24,Cash
+C00683,M,52,Credit Card
+C00684,F,44,Credit Card
+C00685,F,51,Credit Card
+C00686,M,39,Credit Card
+C00687,F,30,Cash
+C00688,F,49,Credit Card
+C00689,F,42,Credit Card
+C00690,M,44,Credit Card
+C00691,M,30,Credit Card
+C00692,M,26,Credit Card
+C00693,F,32,Mobile Payment
+C00694,M,29,Cash
+C00695,M,37,Cash
+C00696,M,49,Mobile Payment
+C00697,M,33,Credit Card
+C00698,M,36,Cash
+C00699,F,37,Cash
+C00700,M,48,Credit Card
+C00701,F,44,Cash
+C00702,M,49,Credit Card
+C00703,F,34,Credit Card
+C00704,M,43,Mobile Payment
+C00705,F,28,Cash
+C00706,M,28,Credit Card
+C00707,F,33,Credit Card
+C00708,M,25,Credit Card
+C00709,F,50,Cash
+C00710,F,48,Cash
+C00711,M,25,Credit Card
+C00712,M,42,Cash
+C00713,F,43,Cash
+C00714,F,34,Credit Card
+C00715,M,30,Cash
+C00716,F,39,Cash
+C00717,F,31,Mobile Payment
+C00718,F,41,Cash
+C00719,F,30,Mobile Payment
+C00720,F,37,Credit Card
+C00721,F,37,Cash
+C00722,F,52,Credit Card
+C00723,F,34,Credit Card
+C00724,F,28,Mobile Payment
+C00725,M,24,Cash
+C00726,M,44,Cash
+C00727,M,42,Credit Card
+C00728,M,52,Cash
+C00729,F,34,Credit Card
+C00730,F,47,Credit Card
+C00731,M,39,Cash
+C00732,M,49,Credit Card
+C00733,F,32,Credit Card
+C00734,F,52,Credit Card
+C00735,M,46,Cash
+C00736,F,49,Credit Card
+C00737,F,50,Cash
+C00738,M,38,Credit Card
+C00739,F,42,Credit Card
+C00740,M,23,Credit Card
+C00741,M,46,Cash
+C00742,M,34,Credit Card
+C00743,M,34,Cash
+C00744,F,28,Credit Card
+C00745,F,36,Cash
+C00746,F,45,Cash
+C00747,M,35,Mobile Payment
+C00748,M,33,Credit Card
+C00749,F,35,Credit Card
+C00750,M,34,Credit Card
+C00751,M,31,Credit Card
+C00752,M,46,Cash
+C00753,M,50,Credit Card
+C00754,F,41,Credit Card
+C00755,M,34,Credit Card
+C00756,F,29,Credit Card
+C00757,F,26,Credit Card
+C00758,M,37,Credit Card
+C00759,F,27,Cash
+C00760,F,40,Cash
+C00761,F,48,Credit Card
+C00762,F,40,Cash
+C00763,F,27,Credit Card
+C00764,F,44,Credit Card
+C00765,F,35,Cash
+C00766,M,34,Mobile Payment
+C00767,F,53,Credit Card
+C00768,M,48,Credit Card
+C00769,F,28,Mobile Payment
+C00770,M,32,Cash
+C00771,F,45,Credit Card
+C00772,M,44,Credit Card
+C00773,F,46,Mobile Payment
+C00774,F,39,Mobile Payment
+C00775,M,23,Mobile Payment
+C00776,F,35,Cash
+C00777,M,44,Cash
+C00778,M,40,Cash
+C00779,M,31,Cash
+C00780,M,39,Mobile Payment
+C00781,F,41,Mobile Payment
+C00782,F,38,Mobile Payment
+C00783,F,46,Mobile Payment
+C00784,F,53,Credit Card
+C00785,F,30,Cash
+C00786,F,25,Cash
+C00787,F,47,Credit Card
+C00788,F,48,Cash
+C00789,F,34,Credit Card
+C00790,F,40,Cash
+C00791,F,28,Mobile Payment
+C00792,F,27,Credit Card
+C00793,M,27,Credit Card
+C00794,F,28,Credit Card
+C00795,F,35,Credit Card
+C00796,F,30,Credit Card
+C00797,F,37,Cash
+C00798,F,30,Credit Card
+C00799,M,50,Credit Card
+C00800,F,39,Credit Card
+C00801,F,36,Credit Card
+C00802,F,35,Mobile Payment
+C00803,M,53,Credit Card
+C00804,M,34,Cash
+C00805,F,51,Credit Card
+C00806,F,25,Credit Card
+C00807,F,49,Mobile Payment
+C00808,M,53,Credit Card
+C00809,M,33,Credit Card
+C00810,F,29,Credit Card
+C00811,M,37,Credit Card
+C00812,F,30,Cash
+C00813,F,36,Credit Card
+C00814,F,40,Credit Card
+C00815,M,40,Mobile Payment
+C00816,F,44,Mobile Payment
+C00817,F,28,Credit Card
+C00818,F,31,Credit Card
+C00819,M,46,Credit Card
+C00820,F,51,Cash
+C00821,M,32,Credit Card
+C00822,F,26,Credit Card
+C00823,M,28,Cash
+C00824,M,40,Credit Card
+C00825,F,38,Credit Card
+C00826,M,41,Credit Card
+C00827,M,25,Cash
+C00828,M,33,Credit Card
+C00829,F,28,Cash
+C00830,F,42,Mobile Payment
+C00831,F,52,Credit Card
+C00832,M,37,Credit Card
+C00833,M,29,Credit Card
+C00834,M,31,Credit Card
+C00835,F,51,Mobile Payment
+C00836,M,33,Cash
+C00837,F,53,Mobile Payment
+C00838,F,24,Cash
+C00839,M,34,Cash
+C00840,F,31,Credit Card
+C00841,M,50,Cash
+C00842,M,47,Cash
+C00843,M,33,Cash
+C00844,F,28,Credit Card
+C00845,F,23,Credit Card
+C00846,M,24,Credit Card
+C00847,M,47,Cash
+C00848,F,24,Cash
+C00849,M,53,Credit Card
+C00850,F,46,Credit Card
+C00851,M,47,Credit Card
+C00852,F,27,Cash
+C00853,F,38,Credit Card
+C00854,F,32,Cash
+C00855,F,52,Credit Card
+C00856,M,35,Cash
+C00857,F,23,Credit Card
+C00858,M,40,Cash
+C00859,M,53,Credit Card
+C00860,F,42,Cash
+C00861,M,42,Cash
+C00862,M,48,Credit Card
+C00863,F,34,Mobile Payment
+C00864,F,46,Credit Card
+C00865,F,28,Credit Card
+C00866,F,29,Cash
+C00867,F,41,Cash
+C00868,F,38,Credit Card
+C00869,F,53,Cash
+C00870,F,45,Credit Card
+C00871,M,29,Cash
+C00872,F,45,Cash
+C00873,F,35,Cash
+C00874,F,32,Credit Card
+C00875,F,29,Credit Card
+C00876,M,35,Cash
+C00877,F,33,Credit Card
+C00878,M,46,Cash
+C00879,M,28,Credit Card
+C00880,M,35,Mobile Payment
+C00881,F,52,Credit Card
+C00882,F,48,Credit Card
+C00883,M,43,Cash
+C00884,F,53,Cash
+C00885,F,40,Credit Card
+C00886,F,39,Cash
+C00887,M,49,Credit Card
+C00888,M,32,Cash
+C00889,M,29,Cash
+C00890,M,40,Credit Card
+C00891,F,53,Cash
+C00892,F,47,Credit Card
+C00893,F,42,Credit Card
+C00894,F,24,Credit Card
+C00895,M,53,Credit Card
+C00896,F,39,Cash
+C00897,F,42,Cash
+C00898,F,37,Credit Card
+C00899,F,25,Credit Card
+C00900,F,39,Cash
+C00901,F,47,Cash
+C00902,M,44,Credit Card
+C00903,M,50,Cash
+C00904,F,33,Cash
+C00905,F,34,Cash
+C00906,F,49,Credit Card
+C00907,M,30,Cash
+C00908,F,51,Credit Card
+C00909,M,24,Credit Card
+C00910,M,48,Credit Card
+C00911,M,50,Credit Card
+C00912,F,49,Credit Card
+C00913,F,36,Credit Card
+C00914,F,41,Cash
+C00915,M,33,Credit Card
+C00916,M,25,Cash
+C00917,M,25,Credit Card
+C00918,F,45,Credit Card
+C00919,F,49,Credit Card
+C00920,M,47,Credit Card
+C00921,M,38,Cash
+C00922,F,49,Credit Card
+C00923,F,47,Credit Card
+C00924,F,52,Credit Card
+C00925,M,33,Credit Card
+C00926,F,44,Credit Card
+C00927,F,43,Credit Card
+C00928,F,41,Mobile Payment
+C00929,F,26,Cash
+C00930,F,50,Credit Card
+C00931,M,38,Credit Card
+C00932,F,35,Cash
+C00933,M,42,Credit Card
+C00934,F,25,Cash
+C00935,F,29,Mobile Payment
+C00936,F,38,Mobile Payment
+C00937,F,37,Credit Card
+C00938,M,43,Cash
+C00939,M,48,Mobile Payment
+C00940,F,32,Cash
+C00941,M,39,Cash
+C00942,F,25,Mobile Payment
+C00943,F,23,Mobile Payment
+C00944,M,50,Credit Card
+C00945,M,29,Cash
+C00946,F,27,Cash
+C00947,F,33,Credit Card
+C00948,M,39,Credit Card
+C00949,M,47,Credit Card
+C00950,M,38,Credit Card
+C00951,M,29,Mobile Payment
+C00952,F,23,Credit Card
+C00953,M,50,Credit Card
+C00954,M,53,Credit Card
+C00955,M,33,Credit Card
+C00956,M,43,Cash
+C00957,F,49,Cash
+C00958,F,31,Cash
+C00959,M,38,Credit Card
+C00960,M,44,Credit Card
+C00961,M,41,Credit Card
+C00962,F,50,Credit Card
+C00963,F,26,Credit Card
+C00964,F,29,Cash
+C00965,M,52,Cash
+C00966,M,46,Credit Card
+C00967,M,42,Credit Card
+C00968,M,45,Cash
+C00969,F,51,Credit Card
+C00970,M,48,Cash
+C00971,M,33,Credit Card
+C00972,F,42,Credit Card
+C00973,M,40,Mobile Payment
+C00974,M,29,Credit Card
+C00975,F,26,Credit Card
+C00976,M,53,Credit Card
+C00977,F,47,Credit Card
+C00978,M,46,Credit Card
+C00979,F,34,Cash
+C00980,F,50,Credit Card
+C00981,M,35,Credit Card
+C00982,M,35,Cash
+C00983,M,28,Credit Card
+C00984,F,50,Credit Card
+C00985,M,24,Credit Card
+C00986,F,45,Mobile Payment
+C00987,M,29,Credit Card
+C00988,F,31,Mobile Payment
+C00989,F,32,Credit Card
+C00990,F,25,Mobile Payment
+C00991,F,48,Credit Card
+C00992,M,29,Cash
+C00993,M,39,Credit Card
+C00994,M,38,Cash
+C00995,F,42,Credit Card
+C00996,F,45,Credit Card
+C00997,M,23,Credit Card
+C00998,F,43,Cash
+C00999,F,37,Cash
+C01000,F,51,Credit Card
+C01001,M,33,Credit Card
+C01002,M,51,Cash
+C01003,F,36,Credit Card
+C01004,M,50,Credit Card
+C01005,M,27,Cash
+C01006,M,28,Mobile Payment
+C01007,M,40,Cash
+C01008,M,53,Credit Card
+C01009,M,52,Mobile Payment
+C01010,M,43,Credit Card
+C01011,F,29,Credit Card
+C01012,M,44,Cash
+C01013,F,38,Mobile Payment
+C01014,M,50,Mobile Payment
+C01015,M,45,Cash
+C01016,F,29,Credit Card
+C01017,M,52,Cash
+C01018,F,23,Cash
+C01019,F,34,Credit Card
+C01020,F,30,Cash
+C01021,F,28,Credit Card
+C01022,F,43,Credit Card
+C01023,F,42,Cash
+C01024,M,41,Mobile Payment
+C01025,M,34,Mobile Payment
+C01026,F,45,Credit Card
+C01027,F,49,Cash
+C01028,M,24,Credit Card
+C01029,F,28,Cash
+C01030,M,23,Mobile Payment
+C01031,F,52,Cash
+C01032,M,35,Cash
+C01033,F,29,Credit Card
+C01034,F,35,Credit Card
+C01035,M,45,Cash
+C01036,F,49,Credit Card
+C01037,F,35,Credit Card
+C01038,F,50,Credit Card
+C01039,F,24,Cash
+C01040,F,53,Credit Card
+C01041,F,43,Mobile Payment
+C01042,F,42,Credit Card
+C01043,M,38,Cash
+C01044,M,51,Credit Card
+C01045,M,32,Cash
+C01046,F,35,Cash
+C01047,M,27,Cash
+C01048,M,28,Credit Card
+C01049,F,31,Credit Card
+C01050,F,36,Cash
+C01051,F,31,Credit Card
+C01052,M,24,Credit Card
+C01053,F,50,Cash
+C01054,M,51,Credit Card
+C01055,M,40,Cash
+C01056,F,31,Cash
+C01057,M,31,Cash
+C01058,M,49,Credit Card
+C01059,M,47,Cash
+C01060,M,44,Mobile Payment
+C01061,M,37,Credit Card
+C01062,M,28,Credit Card
+C01063,F,37,Mobile Payment
+C01064,F,41,Credit Card
+C01065,F,26,Credit Card
+C01066,F,23,Credit Card
+C01067,F,45,Credit Card
+C01068,M,49,Credit Card
+C01069,M,32,Credit Card
+C01070,F,38,Credit Card
+C01071,F,30,Credit Card
+C01072,F,43,Cash
+C01073,F,44,Cash
+C01074,F,28,Cash
+C01075,F,26,Mobile Payment
+C01076,M,46,Credit Card
+C01077,M,50,Mobile Payment
+C01078,M,35,Credit Card
+C01079,F,24,Cash
+C01080,M,41,Cash
+C01081,M,50,Cash
+C01082,M,24,Credit Card
+C01083,F,25,Credit Card
+C01084,M,27,Mobile Payment
+C01085,M,24,Credit Card
+C01086,M,52,Credit Card
+C01087,F,38,Credit Card
+C01088,F,24,Cash
+C01089,F,52,Credit Card
+C01090,F,30,Cash
+C01091,F,32,Credit Card
+C01092,F,40,Credit Card
+C01093,F,53,Cash
+C01094,M,50,Cash
+C01095,M,26,Credit Card
+C01096,M,35,Cash
+C01097,M,24,Credit Card
+C01098,M,45,Credit Card
+C01099,F,28,Cash
+C01100,F,43,Cash
+C01101,F,46,Credit Card
+C01102,F,46,Cash
+C01103,F,48,Credit Card
+C01104,M,50,Credit Card
+C01105,M,38,Credit Card
+C01106,F,24,Credit Card
+C01107,F,40,Cash
+C01108,F,50,Credit Card
+C01109,F,33,Credit Card
+C01110,F,47,Cash
+C01111,F,52,Mobile Payment
+C01112,F,36,Credit Card
+C01113,M,39,Credit Card
+C01114,F,35,Mobile Payment
+C01115,M,32,Cash
+C01116,F,33,Credit Card
+C01117,F,31,Cash
+C01118,M,26,Cash
+C01119,F,50,Cash
+C01120,M,39,Mobile Payment
+C01121,M,38,Cash
+C01122,M,33,Credit Card
+C01123,M,34,Mobile Payment
+C01124,M,53,Credit Card
+C01125,M,30,Mobile Payment
+C01126,F,36,Credit Card
+C01127,F,41,Credit Card
+C01128,M,30,Credit Card
+C01129,M,40,Credit Card
+C01130,M,34,Credit Card
+C01131,F,36,Credit Card
+C01132,F,46,Credit Card
+C01133,M,28,Cash
+C01134,M,34,Credit Card
+C01135,F,49,Mobile Payment
+C01136,M,46,Credit Card
+C01137,F,52,Credit Card
+C01138,M,47,Cash
+C01139,F,51,Cash
+C01140,M,47,Mobile Payment
+C01141,M,31,Cash
+C01142,M,30,Mobile Payment
+C01143,F,45,Mobile Payment
+C01144,M,40,Cash
+C01145,M,29,Cash
+C01146,F,30,Mobile Payment
+C01147,F,30,Credit Card
+C01148,M,52,Cash
+C01149,F,34,Cash
+C01150,F,52,Cash
+C01151,M,38,Credit Card
+C01152,M,23,Cash
+C01153,M,35,Credit Card
+C01154,M,29,Cash
+C01155,F,53,Credit Card
+C01156,M,38,Credit Card
+C01157,F,45,Credit Card
+C01158,F,28,Credit Card
+C01159,F,41,Cash
+C01160,M,36,Credit Card
+C01161,M,35,Cash
+C01162,M,32,Credit Card
+C01163,M,31,Credit Card
+C01164,M,52,Credit Card
+C01165,M,29,Credit Card
+C01166,F,49,Credit Card
+C01167,M,40,Mobile Payment
+C01168,F,42,Credit Card
+C01169,F,37,Credit Card
+C01170,M,26,Credit Card
+C01171,F,32,Credit Card
+C01172,M,37,Cash
+C01173,M,30,Credit Card
+C01174,F,26,Cash
+C01175,M,27,Credit Card
+C01176,F,52,Mobile Payment
+C01177,F,39,Credit Card
+C01178,M,43,Credit Card
+C01179,F,34,Cash
+C01180,F,29,Credit Card
+C01181,M,39,Credit Card
+C01182,M,39,Credit Card
+C01183,F,48,Cash
+C01184,F,36,Mobile Payment
+C01185,F,36,Credit Card
+C01186,M,44,Cash
+C01187,M,24,Credit Card
+C01188,M,27,Credit Card
+C01189,F,34,Mobile Payment
+C01190,M,33,Mobile Payment
+C01191,F,41,Credit Card
+C01192,F,28,Credit Card
+C01193,M,35,Credit Card
+C01194,F,35,Cash
+C01195,M,49,Mobile Payment
+C01196,M,27,Credit Card
+C01197,M,44,Credit Card
+C01198,F,42,Credit Card
+C01199,F,27,Credit Card
+C01200,M,45,Credit Card
+C01201,M,24,Credit Card
+C01202,F,26,Credit Card
+C01203,F,49,Credit Card
+C01204,M,25,Cash
+C01205,M,27,Credit Card
+C01206,M,44,Cash
+C01207,M,33,Cash
+C01208,F,42,Cash
+C01209,M,53,Credit Card
+C01210,F,38,Credit Card
+C01211,F,45,Cash
+C01212,M,34,Credit Card
+C01213,F,37,Credit Card
+C01214,F,52,Credit Card
+C01215,M,44,Cash
+C01216,M,45,Cash
+C01217,M,43,Credit Card
+C01218,M,41,Credit Card
+C01219,F,36,Mobile Payment
+C01220,M,25,Cash
+C01221,F,29,Cash
+C01222,F,24,Credit Card
+C01223,F,45,Credit Card
+C01224,M,48,Mobile Payment
+C01225,F,28,Credit Card
+C01226,F,23,Credit Card
+C01227,M,36,Credit Card
+C01228,F,34,Credit Card
+C01229,F,30,Credit Card
+C01230,F,37,Credit Card
+C01231,F,28,Cash
+C01232,M,47,Credit Card
+C01233,M,30,Cash
+C01234,F,37,Cash
+C01235,M,34,Cash
+C01236,M,34,Mobile Payment
+C01237,M,25,Credit Card
+C01238,F,38,Credit Card

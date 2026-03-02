@@ -1,0 +1,83 @@
+CUSTOMER SEGMENTATION ANALYSIS REPORT
+==================================================
+
+EXECUTIVE SUMMARY
+--------------------
+Total customers analyzed: 1231
+Number of segments identified: 5
+Date of analysis: 2026-03-02 12:42
+
+CLUSTER PROFILES
+--------------------
+Cluster 0:
+  - Middle-aged customers (avg age: 35.7 years)
+  - High-spending (avg total: HKD 32502)
+  - Frequent shoppers (avg 7.1 purchases)
+  - Prefers: Clothing
+  - Balanced gender (50.2% female)
+  - Size: 289 customers (23.5% of total)
+
+Cluster 1:
+  - Middle-aged customers (avg age: 36.3 years)
+  - Low-spending (avg total: HKD 9326)
+  - Regular shoppers (avg 3.6 purchases)
+  - Prefers: Groceries
+  - Balanced gender (50.6% female)
+  - Size: 251 customers (20.4% of total)
+
+Cluster 2:
+  - Middle-aged customers (avg age: 36.0 years)
+  - Medium-spending (avg total: HKD 19422)
+  - Occasional shoppers (avg 3.3 purchases)
+  - Prefers: Electronics
+  - Balanced gender (47.5% female)
+  - Size: 162 customers (13.2% of total)
+
+Cluster 3:
+  - Older customers (avg age: 46.3 years)
+  - Medium-spending (avg total: HKD 17020)
+  - Regular shoppers (avg 4.4 purchases)
+  - Prefers: Clothing
+  - Balanced gender (51.4% female)
+  - Size: 294 customers (23.9% of total)
+
+Cluster 4:
+  - Middle-aged customers (avg age: 32.0 years)
+  - Low-spending (avg total: HKD 11107)
+  - Occasional shoppers (avg 3.5 purchases)
+  - Prefers: Clothing
+  - Balanced gender (55.3% female)
+  - Size: 235 customers (19.1% of total)
+
+
+MARKETING RECOMMENDATIONS
+-------------------------
+For Cluster 0:
+  - General promotions and seasonal campaigns
+  - Newsletters with personalized recommendations
+
+For Cluster 1:
+  - General promotions and seasonal campaigns
+  - Newsletters with personalized recommendations
+
+For Cluster 2:
+  - Target with premium electronics offers and loyalty programs
+  - Early access to new product launches
+  - Bundle deals with accessories
+
+For Cluster 3:
+  - General promotions and seasonal campaigns
+  - Newsletters with personalized recommendations
+
+For Cluster 4:
+  - Social media fashion campaigns
+  - Student discounts and seasonal sales
+  - Influencer collaborations
+
+
+KEY INSIGHTS
+---------------
+1. Customer segments show distinct purchasing patterns
+2. Different clusters respond to different marketing approaches
+3. Personalization can significantly improve campaign effectiveness
+4. Regular re-clustering recommended to track changing customer behavior
